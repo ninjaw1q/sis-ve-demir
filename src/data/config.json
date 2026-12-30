@@ -1,0 +1,76 @@
+{
+  "title": "SİS VE DEMİR",
+  "subtitle": "KARAKOL-09",
+  "version": "1.0.0",
+  "palette": {
+    "fogColor": "#1c2625",
+    "fogDensity": 0.068,
+    "ambientColor": "#283635",
+    "ambientIntensity": 0.72,
+    "hemisphereSky": "#3d4e4c",
+    "hemisphereGround": "#1a1816",
+    "hemisphereIntensity": 0.55,
+    "tungsten": "#f4b96e",
+    "emergencyRed": "#e03a2f",
+    "coldFluorescent": "#9fc2be",
+    "crtGreen": "#7cff9c",
+    "laserColor": "#ff3828",
+    "flashlightColor": "#ffe9c6"
+  },
+  "player": {
+    "radius": 0.42,
+    "height": 1.72,
+    "walkSpeed": 3.55,
+    "sprintSpeed": 5.65,
+    "aimSpeed": 2.05,
+    "maxHp": 100,
+    "maxBattery": 100,
+    "batteryDrainPerSec": 1.8,
+    "batteryRechargePerSec": 4.8,
+    "cameraOffset": { "right": 0.56, "up": 1.56, "back": 2.55 },
+    "aimCameraOffset": { "right": 0.52, "up": 1.54, "back": 1.25 },
+    "fov": 62,
+    "aimFov": 46,
+    "walkNoiseRadius": 4.0,
+    "sprintNoiseRadius": 10.5,
+    "kickRange": 2.45,
+    "kickDamage": 68,
+    "kickSplashDamage": 34,
+    "kickSplashRadius": 2.2,
+    "kickKnockback": 6.8,
+    "hitStopSeconds": 0.08,
+    "interactRange": 2.45
+  },
+  "render": {
+    "defaultMode": "ps2",
+    "modes": {
+      "ps1": { "label": "PS1 (240p)", "height": 240, "quantize": 18.0, "dither": 1.0, "grain": 0.045 },
+      "ps2": { "label": "PS2 (480p)", "height": 480, "quantize": 34.0, "dither": 0.72, "grain": 0.028 },
+      "hd": { "label": "Net HD", "height": 0, "quantize": 128.0, "dither": 0.0, "grain": 0.01 }
+    },
+    "defaultDither": true,
+    "defaultJitter": false,
+    "jitterStrength": 0.0045
+  },
+  "audio": {
+    "masterVolume": 0.75,
+    "ambientGain": 0.24,
+    "reverbWet": 0.28
+  },
+  "workbench": {
+    "maxLevel": 3,
+    "costs": {
+      "damage": [25, 45, 70],
+      "capacity": [20, 40, 65],
+      "reload": [20, 35, 60],
+      "kick": [30, 50, 80]
+    },
+    "bonuses": {
+      "damagePerLevel": 0.22,
+      "capacityPerLevel": 2,
+      "reloadFactorPerLevel": 0.16,
+      "kickStaggerPerLevel": 0.25,
+      "kickDamagePerLevel": 18
+    }
+  }
+}

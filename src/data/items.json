@@ -1,0 +1,83 @@
+{
+  "serum": {
+    "id": "serum",
+    "name": "Serum",
+    "description": "Soğuk sentetik ağrı kesici. 45 can yeniler.",
+    "type": "heal",
+    "value": 45,
+    "color": "#4ee38b",
+    "maxStack": 6
+  },
+  "ammo_pistol": {
+    "id": "ammo_pistol",
+    "name": "9mm Mermi",
+    "description": "M9-K tabanca için pirinç kovanlı mühimmat.",
+    "type": "ammo",
+    "value": 12,
+    "color": "#e2bc63",
+    "maxStack": 60
+  },
+  "ammo_shotgun": {
+    "id": "ammo_shotgun",
+    "name": "Pompalı Fişeği",
+    "description": "S-12 için ağır saçma fişeği.",
+    "type": "ammo",
+    "value": 6,
+    "color": "#d44b3c",
+    "maxStack": 30
+  },
+  "battery": {
+    "id": "battery",
+    "name": "Lityum Pil",
+    "description": "El feneri hücresini tamamen doldurur.",
+    "type": "battery",
+    "value": 100,
+    "color": "#78d9ff",
+    "maxStack": 4
+  },
+  "scrap": {
+    "id": "scrap",
+    "name": "Hurda",
+    "description": "Geliştirme tezgahında silah yükseltmek için metal parça.",
+    "type": "currency",
+    "value": 20,
+    "color": "#b49a74",
+    "maxStack": 999
+  },
+  "fuse_1": {
+    "id": "fuse_1",
+    "name": "Sigorta I",
+    "description": "Jeneratör odasından alınan yüksek voltajlı sigorta.",
+    "type": "key",
+    "value": 1,
+    "color": "#ffbb55",
+    "maxStack": 1
+  },
+  "fuse_2": {
+    "id": "fuse_2",
+    "name": "Sigorta II",
+    "description": "Kazan dairesindeki bekçinin koruduğu yedek sigorta.",
+    "type": "key",
+    "value": 1,
+    "color": "#ffbb55",
+    "maxStack": 1
+  },
+  "access_card": {
+    "id": "access_card",
+    "name": "Erişim Kartı",
+    "description": "Karakol-09 dış çıkış kilidi için yetkili manyetik kart.",
+    "type": "key",
+    "value": 1,
+    "color": "#5ce3c0",
+    "maxStack": 1
+  },
+  "weapon_shotgun": {
+    "id": "weapon_shotgun",
+    "name": "S-12 Pompalı",
+    "description": "Yakın mesafede ölümcül savurma ve yüksek sersemletme.",
+    "type": "weapon",
+    "value": 1,
+    "color": "#9b5e4a",
+    "maxStack": 1
+  }
+}
