@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="72" fill="#0d1413"/>
+  <rect x="24" y="24" width="464" height="464" rx="56" fill="none" stroke="#3a4f4a" stroke-width="10"/>
+  <circle cx="256" cy="238" r="108" fill="none" stroke="#e03a2f" stroke-width="14" opacity="0.9"/>
+  <circle cx="256" cy="238" r="34" fill="#ffae36"/>
+  <rect x="148" y="388" width="216" height="16" rx="4" fill="#7cff9c"/>
+  <text x="256" y="366" fill="#dce5e1" font-family="monospace" font-size="42" font-weight="bold" text-anchor="middle" letter-spacing="6">SİS</text>
+</svg>

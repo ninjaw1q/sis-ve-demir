@@ -1,0 +1,19 @@
+{
+  "name": "SİS VE DEMİR — Karakol-09",
+  "short_name": "SİS VE DEMİR",
+  "description": "PS1/PS2 retro 3D survival-horror oyunu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0a0f0e",
+  "theme_color": "#0a0f0e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
